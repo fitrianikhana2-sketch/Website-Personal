@@ -1,0 +1,783 @@
+
+/* =========================
+   PENGATURAN DASAR
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8ed;
+    color: #4e342e;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #6f3e20;
+}
+
+.section-label {
+    color: #a66a3f;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+
+/* =========================
+   HEADER DAN NAVIGASI
+========================= */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #6f3e20;
+    color: white;
+    padding: 20px 8%;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: #ffd28a;
+}
+
+
+/* =========================
+   BERANDA
+========================= */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    padding: 65px 8%;
+    background-color: #f4dfc1;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content .section-label {
+    text-align: left;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 22px;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid white;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+.button {
+    display: inline-block;
+    background-color: #8b542e;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #593018;
+}
+
+
+/* =========================
+   TENTANG KAMI
+========================= */
+
+.about {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.about p:last-child {
+    max-width: 750px;
+    margin: 15px auto 0;
+}
+
+
+/* =========================
+   KEUNGGULAN
+========================= */
+
+.benefits {
+    padding: 45px 8%;
+    background-color: #f4dfc1;
+    text-align: center;
+}
+
+.benefit-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.benefit-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 3px 8px #00000010;
+}
+
+.benefit-card h3 {
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   KATALOG PRODUK
+========================= */
+
+.catalog {
+    padding: 45px 8%;
+}
+
+.catalog h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #755b49;
+}
+
+.stock-information {
+    background-color: #f4dfc1;
+    border-radius: 8px;
+    padding: 13px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #e3c7a5;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 8px #00000010;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px #00000018;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.product-content h3 {
+    margin-bottom: 8px;
+}
+
+.product-content p {
+    color: #755b49;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #a45119;
+    font-size: 18px;
+    font-weight: bold;
+    display: block;
+    margin: 10px 0;
+}
+
+
+/* =========================
+   INFORMASI STOK
+========================= */
+
+.stock {
+    background-color: #e7f5e9;
+    color: #26723c !important;
+    padding: 7px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.stock-empty {
+    background-color: #fce4e4;
+    color: #b42318 !important;
+}
+
+.product-button {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    padding: 11px;
+    background-color: #8b542e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.product-button:hover {
+    background-color: #593018;
+}
+
+.product-button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   HALAMAN KERANJANG
+========================= */
+
+.cart-container {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.cart-container > h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background-color: white;
+    border: 1px solid #e3c7a5;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info h3 {
+    margin-bottom: 5px;
+}
+
+.cart-item-info small {
+    color: #755b49;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.quantity-control button {
+    background-color: #8b542e;
+    color: white;
+    border: none;
+    padding: 7px 13px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.quantity-control span {
+    font-weight: bold;
+}
+
+.delete-button {
+    background-color: #b94b3c;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-summary {
+    background-color: #f4dfc1;
+    border-radius: 10px;
+    padding: 22px;
+    margin: 25px 0;
+}
+
+.cart-summary h3 {
+    margin-bottom: 15px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+}
+
+.total-row {
+    border-top: 1px solid #c8a47d;
+    margin-top: 10px;
+    padding-top: 15px;
+    font-size: 18px;
+}
+
+.empty-cart {
+    background-color: white;
+    padding: 35px 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.empty-cart h3,
+.empty-cart h2 {
+    margin-bottom: 10px;
+}
+
+.empty-cart .button {
+    margin-top: 15px;
+}
+
+.continue-shopping {
+    display: inline-block;
+    color: #8b542e;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+
+/* =========================
+   FORMULIR PEMESANAN
+========================= */
+
+.checkout-section {
+    background-color: #f4dfc1;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+
+.checkout-section h2 {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.order-form {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #6f3e20;
+    margin-bottom: 7px;
+}
+
+.form-group input {
+    padding: 11px;
+    border: 1px solid #d6b894;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #8b542e;
+}
+
+.radio-group {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+}
+
+.radio-group input {
+    accent-color: #8b542e;
+}
+
+.order-button {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background-color: #8b542e;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.order-button:hover {
+    background-color: #593018;
+}
+
+
+/* =========================
+   HALAMAN KONTAK
+========================= */
+
+.contact-container {
+    max-width: 750px;
+    margin: 45px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.contact-container > p {
+    margin-bottom: 20px;
+}
+
+.contact-container h1 {
+    margin-bottom: 15px;
+}
+
+.contact-card {
+    background-color: white;
+    border: 1px solid #e3c7a5;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 20px 0;
+}
+
+.contact-card h3 {
+    margin-bottom: 8px;
+}
+
+.contact-card .button {
+    margin-top: 15px;
+}
+
+
+/* =========================
+   STRUK PEMBELIAN
+========================= */
+
+.receipt-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.receipt {
+    background-color: white;
+    border: 1px solid #d6b894;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.receipt-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.receipt-header h2 {
+    font-size: 25px;
+}
+
+.receipt-info {
+    margin: 20px 0;
+}
+
+.receipt-info p {
+    margin: 6px 0;
+    overflow-wrap: anywhere;
+}
+
+.receipt h3 {
+    margin: 15px 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.receipt-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 480px;
+    margin: 15px 0;
+}
+
+.receipt-table th,
+.receipt-table td {
+    border: 1px solid #e3c7a5;
+    padding: 10px;
+    text-align: center;
+}
+
+.receipt-table th {
+    background-color: #f4dfc1;
+}
+
+.receipt-total {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.receipt-footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #755b49;
+}
+
+.receipt-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #6f3e20;
+    color: white;
+    text-align: center;
+    padding: 30px 20px 15px;
+    margin-top: 35px;
+}
+
+footer h3 {
+    color: white;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.social-links a {
+    color: white;
+    background-color: #a66a3f;
+    text-decoration: none;
+    padding: 9px 18px;
+    border-radius: 6px;
+}
+
+.social-links a:hover {
+    background-color: #c58a5c;
+}
+
+.copyright {
+    border-top: 1px solid #ffffff55;
+    padding-top: 15px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+
+/* =========================
+   RESPONSIVE HP
+========================= */
+
+@media (max-width: 600px) {
+
+    .site-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-content .section-label {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero-image img {
+        max-width: 300px;
+    }
+
+    .catalog {
+        padding: 35px 5%;
+    }
+
+    .product-container {
+        grid-template-columns:
+            repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .product-card img {
+        height: 200px;
+    }
+
+    .cart-container {
+        padding: 15px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .quantity-control {
+        margin: 10px 0;
+    }
+
+    .checkout-section {
+        padding: 18px;
+    }
+
+    .order-form {
+        padding: 18px;
+    }
+
+    .receipt {
+        padding: 15px;
+    }
+
+    .receipt-header h2 {
+        font-size: 20px;
+    }
+}
+
+
+/* =========================
+   PENGATURAN CETAK STRUK
+========================= */
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+    .site-header,
+    footer,
+    .no-print,
+    .receipt-actions {
+        display: none !important;
+    }
+
+    .receipt-container {
+        margin: 0;
+        padding: 0;
+        max-width: 100%;
+    }
+
+    .receipt {
+        border: none;
+        box-shadow: none;
+        padding: 10px;
+    }
+
+    .receipt-table th {
+        background-color: #eee !important;
+        print-color-adjust: exact;
+    }
+}

@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struk Pembelian | Mama Elsa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header no-print">
+    <div class="logo">Kerupuk Mama Elsa</div>
+
+    <nav class="menu">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+    </nav>
+</header>
+
+<main class="receipt-container">
+
+    <div id="receipt-content">
+        <!-- Struk diisi melalui JavaScript -->
+    </div>
+
+    <div class="receipt-actions no-print">
+        <button onclick="window.print()" class="order-button">
+            🖨️ Cetak Struk
+        </button>
+
+        <a href="produk.html" class="button">
+            Belanja Lagi
+        </a>
+    </div>
+
+</main>
+
+<script src="transaksi.js"></script>
+</body>
+</html>

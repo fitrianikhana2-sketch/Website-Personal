@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang | Kerupuk Mama Elsa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">Kerupuk Mama Elsa</div>
+
+    <nav class="menu">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="keranjang.html" class="active">
+            Keranjang 🛒 <span id="cart-count">0</span>
+        </a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<main class="cart-container">
+
+    <p class="section-label">BELANJA ANDA</p>
+    <h1>Keranjang Belanja 🛒</h1>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-summary">
+        <h3>Ringkasan Belanja</h3>
+
+        <div class="summary-row">
+            <span>Total Barang</span>
+            <span id="total-items">0</span>
+        </div>
+
+        <div class="summary-row total-row">
+            <span>Total Pembayaran</span>
+            <strong id="cart-total">Rp0</strong>
+        </div>
+    </div>
+
+    <section class="checkout-section" id="checkout-section">
+
+        <h2>Formulir Pemesanan</h2>
+        <p class="subtitle">
+            Silakan lengkapi data pemesanan Anda.
+        </p>
+
+        <form id="checkout-form">
+
+            <div class="form-group">
+                <label for="nama">Nama Pelanggan</label>
+                <input type="text" id="nama"
+                    placeholder="Masukkan nama Anda" required>
+            </div>
+
+            <div class="form-group">
+                <label for="hp">Nomor HP</label>
+                <input type="tel" id="hp"
+                    placeholder="Masukkan nomor HP" required>
+            </div>
+
+            <div class="form-group">
+                <label for="tanggal">Tanggal Pemesanan</label>
+                <input type="date" id="tanggal" required>
+            </div>
+
+            <div class="form-group">
+                <label>Metode Pengambilan</label>
+
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="metode"
+                            value="Ambil di Toko" required>
+                        Ambil di Toko
+                    </label>
+
+                    <label>
+                        <input type="radio" name="metode"
+                            value="Diantar">
+                        Diantar
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="order-button">
+                Pesan Sekarang
+            </button>
+
+        </form>
+    </section>
+
+    <a href="produk.html" class="continue-shopping">
+        ← Lanjut Belanja
+    </a>
+
+</main>
+
+<footer>
+    <h3>Kerupuk Mama Elsa</h3>
+    <p class="copyright">
+        &copy; 2026 Mama Elsa. Semua Hak Dilindungi.
+    </p>
+</footer>
+
+<script src="transaksi.js"></script>
+</body>
+</html>
+ss
